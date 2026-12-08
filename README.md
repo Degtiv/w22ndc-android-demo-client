@@ -1,8 +1,8 @@
 # W22NDC для Android
 
-Версия 0.0.25-00 для Android 8.0 (API 26) и новее. Публичный адрес сервера по умолчанию — `https://w22ndc.sknt.ru`. Для компактной арены и автопрохождения FFA требуется игровой сервер 0.0.25.
+Версия 0.0.28-00 для Android 8.0 (API 26) и новее. Публичный адрес сервера по умолчанию — `https://w22ndc.sknt.ru`. Для компактной арены и автопрохождения FFA требуется игровой сервер 0.0.25.
 
-[Скачать подписанный APK 0.0.25-00](https://github.com/Degtiv/w22ndc-android-demo-client/releases/download/v0.0.25-00/w22ndc-android-0.0.25-00.apk) · [Релиз APK и AAB](https://github.com/Degtiv/w22ndc-android-demo-client/releases/tag/v0.0.25-00)
+[Скачать подписанный APK 0.0.28-00](https://github.com/Degtiv/w22ndc-android-demo-client/releases/download/v0.0.28-00/w22ndc-android-0.0.28-00.apk) · [Релиз APK и AAB](https://github.com/Degtiv/w22ndc-android-demo-client/releases/tag/v0.0.28-00)
 
 Откройте PvP и выберите «Поиск артефакта» или «Полное уничтожение (FFA)». Пригласите участников по ключу и запустите матч FFA. Можно включить автопрохождение для своей стороны или вернуться к ручному управлению кнопкой остановки. В меню «Подключить MCP» можно ввести короткий ключ или отсканировать QR. Ключ наблюдателя даёт обзор пригласившей стороны.
 
@@ -10,10 +10,10 @@
 
 У корпуса XS и аккумулятора подсветка своей команды. Для проверки моделей включите «Отладочная комната с 3D-камерой» при создании FFA. После запуска откройте «Камера DEBUG_SCOUT» и начните трансляцию.
 
-SHA-256 файла `w22ndc-android-0.0.25-00.apk`.
+SHA-256 файла `w22ndc-android-0.0.28-00.apk`.
 
 ~~~text
-1a894473101ab9feb3116447cc5fd25fe863e69ed8c6f2c03180d124ddb91095
+5b168e64f06b055b26299a7024883da42ff14db59222fb02da3225b22b68c71a
 ~~~
 
-[Код и скрипт сборки](https://github.com/Degtiv/w22ndc-demo-client/tree/v0.0.25-00) · [Визуальный гайд](https://github.com/Degtiv/w22ndc-demo-client/blob/v0.0.25-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
+[Код и скрипт сборки](https://github.com/Degtiv/w22ndc-demo-client/tree/v0.0.28-00) · [Визуальный гайд](https://github.com/Degtiv/w22ndc-demo-client/blob/v0.0.28-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
