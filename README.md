@@ -1,8 +1,8 @@
 # W22NDC для Android
 
-Версия 0.0.32-02 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
+Версия 0.0.32-03 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
 
-[Скачать подписанный APK 0.0.32-02](https://github.com/Degtiv/w22ndc-android-demo-client/releases/download/v0.0.32-02/w22ndc-android-0.0.32-02.apk) · [Релиз APK и AAB](https://github.com/Degtiv/w22ndc-android-demo-client/releases/tag/v0.0.32-02)
+[Скачать подписанный APK 0.0.32-03](https://github.com/Degtiv/w22ndc-android-demo-client/releases/download/v0.0.32-03/w22ndc-android-0.0.32-03.apk) · [Релиз APK и AAB](https://github.com/Degtiv/w22ndc-android-demo-client/releases/tag/v0.0.32-03)
 
 Кнопка с нотой на верхней панели открывает радио. Выберите «Чилл», «Драйв», «Эмбиент» или «Проектирование» и нажмите «Играть». В каждом стиле по 42 трека. Коснитесь волны или перетащите маркер для перемотки. На паузе перемотка не возобновляет воспроизведение. На час прослушивания уходит около 22 МБ. Кнопка паузы останавливает загрузку музыки.
 
@@ -12,10 +12,10 @@
 
 После закрытия приложения выберите **Вернуться в игру**, пока сервер хранит сессию. **Покинуть комнату** освободит место. Крестик в лобби удалит последнее подключение на этом устройстве.
 
-SHA-256 файла `w22ndc-android-0.0.32-02.apk`.
+SHA-256 файла `w22ndc-android-0.0.32-03.apk`.
 
 ~~~text
-15a2cddca6e6057ae34a477fb7c2d38ca1d3f377d85c0c0a54d93eb36fabdfe1
+a88383a1de8aa3495820fa022565e2480da42ecbe9d3672eeaea3034bf45dbde
 ~~~
 
-[Код и скрипт сборки](https://github.com/Degtiv/w22ndc-demo-client/tree/v0.0.32-02) · [Визуальный гайд](https://github.com/Degtiv/w22ndc-demo-client/blob/v0.0.32-02/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
+[Код и скрипт сборки](https://github.com/Degtiv/w22ndc-demo-client/tree/v0.0.32-03) · [Визуальный гайд](https://github.com/Degtiv/w22ndc-demo-client/blob/v0.0.32-03/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
