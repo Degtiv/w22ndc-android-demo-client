@@ -1,8 +1,8 @@
 # W22NDC для Android
 
-Версия 0.0.31-01 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
+Версия 0.0.31-02 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
 
-[Скачать подписанный APK 0.0.31-01](https://github.com/Degtiv/w22ndc-android-demo-client/releases/download/v0.0.31-01/w22ndc-android-0.0.31-01.apk) · [Релиз APK и AAB](https://github.com/Degtiv/w22ndc-android-demo-client/releases/tag/v0.0.31-01)
+[Скачать подписанный APK 0.0.31-02](https://github.com/Degtiv/w22ndc-android-demo-client/releases/download/v0.0.31-02/w22ndc-android-0.0.31-02.apk) · [Релиз APK и AAB](https://github.com/Degtiv/w22ndc-android-demo-client/releases/tag/v0.0.31-02)
 
 В лобби выберите открытую комнату или нажмите **Вход по ключу**. Можно отсканировать QR. Для своей игры нажмите **Новая игра**, назовите комнату и выберите сценарий. В PvP можно выбрать стартовую позицию на карте. Каждый управляющий нажимает **Готов**, затем владелец запускает матч. В кампании после победы те же участники собираются перед следующей миссией.
 
@@ -10,10 +10,10 @@
 
 После закрытия приложения выберите **Вернуться в игру**, пока сервер хранит сессию. **Покинуть комнату** освободит место. Крестик в лобби удалит последнее подключение на этом устройстве.
 
-SHA-256 файла `w22ndc-android-0.0.31-01.apk`.
+SHA-256 файла `w22ndc-android-0.0.31-02.apk`.
 
 ~~~text
-e86e7703b85edab8d57089b74beb22066bcbbf67006b0e4efb21db9add869c1d
+fe36fe8b9f2115173e17de565da4dfa7a822adc31d3745f8904538253962058e
 ~~~
 
-[Код и скрипт сборки](https://github.com/Degtiv/w22ndc-demo-client/tree/v0.0.31-01) · [Визуальный гайд](https://github.com/Degtiv/w22ndc-demo-client/blob/v0.0.31-01/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
+[Код и скрипт сборки](https://github.com/Degtiv/w22ndc-demo-client/tree/v0.0.31-02) · [Визуальный гайд](https://github.com/Degtiv/w22ndc-demo-client/blob/v0.0.31-02/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
