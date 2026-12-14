@@ -1,10 +1,10 @@
 # <img src="docs/chassis-mark.png" width="48" height="48" alt=""> W22NDC для Android
 
-Версия 0.0.34-01 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
+Версия 0.0.35-00 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
 
-[Скачать подписанный APK 0.0.34-01](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.34-01/w22ndc-android-0.0.34-01.apk) · [Релиз APK и AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.34-01)
+[Скачать подписанный APK 0.0.35-00](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.35-00/w22ndc-android-0.0.35-00.apk) · [Релиз APK и AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.35-00)
 
-В выпуске с `versionCode 56` обновлены значок, оформление лобби, цвета системных панелей и QR-сканера. Игровое поле остаётся тёмным в обеих темах.
+Выпуск `versionCode 57` совместим с сервером 0.0.35. В «Полном уничтожении» на карте появились обозначения новых модулей, статусы работ и предупреждения. Панель своего дрона показывает исходный цвет после смены управления. Состав и склад читаются один раз на кадр. Android остаётся клиентом наблюдения. Действия доступны на компьютере и через скрипты. [Правила FFA](https://w22ndc.sknt.ru/pvp/ffa/)
 
 <p><img width="300" src="docs/mobile-dark.png" alt="Тёмная тема лобби"> <img width="300" src="docs/mobile-light.png" alt="Светлая тема лобби"></p>
 
@@ -22,7 +22,7 @@
 
 | Файл | SHA-256 |
 | --- | --- |
-| APK | `e8272627ab4bb95cacd19e498ba906c4c912a31aba5e2f00ac26156a1cc9e622` |
-| AAB | `27ba3fabb277c291baa171de06db3ae7374a8fb9e7e1287b58f8f1009dce70e4` |
+| APK | `354c225f7b5d9d1bb562a8c20244ecad1724b40baaec226b92068a230e421ce5` |
+| AAB | `fc401e7062869b4574c50b08a0c28eb5ca0a7efe3d72d6481938482c34ec57f1` |
 
-[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.34-01) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.34-01/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
+[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.35-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.35-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
