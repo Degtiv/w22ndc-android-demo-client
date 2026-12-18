@@ -1,10 +1,10 @@
 # <img src="docs/chassis-mark.png" width="48" height="48" alt=""> W22NDC для Android
 
-Версия 0.0.38-01 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
+Версия 0.0.39-00 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
 
-Локальная сборка `versionCode 61` совместима с сервером 0.0.38. Файлы `w22ndc-android-0.0.38-01.apk` и `w22ndc-android-0.0.38-01.aab` предназначены для проверки до публикации. [Адрес выпуска после публикации](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.38-01) · [Последний опубликованный выпуск](https://github.com/degtech-official/w22ndc-android-demo-client/releases/latest)
+Выпуск `versionCode 62` совместим с сервером 0.0.39. [Скачать APK](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.39-00/w22ndc-android-0.0.39-00.apk) · [Скачать AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.39-00/w22ndc-android-0.0.39-00.aab) · [Выпуск 0.0.39-00](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.39-00)
 
-Клиент показывает состояние деталей, доступные стороны промышленных куч и области, обнаруженные своими локаторами. Попытка сменить процессор скрыта. Сравните окраску со списком своих машин. Android остаётся клиентом наблюдения. Действия доступны на компьютере и через скрипты. [Правила FFA](https://w22ndc.sknt.ru/pvp/ffa/)
+Клиент показывает рельеф, заряд аккумуляторов, состояние деталей, доступные стороны промышленных куч и области, обнаруженные своими локаторами. Попытка сменить процессор скрыта. Сравните окраску со списком своих машин. Android остаётся клиентом наблюдения. Действия доступны на компьютере и через скрипты. [Механики игры](https://w22ndc.sknt.ru/mechanics/) · [Правила FFA](https://w22ndc.sknt.ru/pvp/ffa/)
 
 <p><img width="300" src="docs/mobile-dark.png" alt="Тёмная тема лобби"> <img width="300" src="docs/mobile-light.png" alt="Светлая тема лобби"></p>
 
@@ -22,7 +22,7 @@
 
 | Файл | SHA-256 |
 | --- | --- |
-| APK | `354c225f7b5d9d1bb562a8c20244ecad1724b40baaec226b92068a230e421ce5` |
-| AAB | `fc401e7062869b4574c50b08a0c28eb5ca0a7efe3d72d6481938482c34ec57f1` |
+| APK | `d2aa0d5cb5b813e10ab56728d1f7cb7c0d97c03db18a71c494ced2aefff7df95` |
+| AAB | `552151dd374a5b08e330b231bec02c783da3bc4266109160321f15a3ad80320f` |
 
-[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.35-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.35-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
+[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.39-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.39-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
