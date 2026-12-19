@@ -1,8 +1,10 @@
 # <img src="docs/chassis-mark.png" width="48" height="48" alt=""> W22NDC для Android
 
-Версия 0.0.39-00 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
+Версия 0.0.40-00 для Android 8.0 (API 26) и новее. При запуске клиент выбирает `https://w22ndc.sknt.ru`, если в настройках нет собственного HTTPS-сервера. При обновлении устаревший адрес `degtech.sknt.ru:18080` заменяется публичным. Чтобы вернуться к публичному серверу, очистите поле адреса в настройках.
 
-Выпуск `versionCode 62` совместим с сервером 0.0.39. [Скачать APK](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.39-00/w22ndc-android-0.0.39-00.apk) · [Скачать AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.39-00/w22ndc-android-0.0.39-00.aab) · [Выпуск 0.0.39-00](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.39-00)
+Выпуск `versionCode 63` совместим с сервером 0.0.40. [Скачать APK](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.40-00/w22ndc-android-0.0.40-00.apk) · [Скачать AAB](https://github.com/degtech-official/w22ndc-android-demo-client/releases/download/v0.0.40-00/w22ndc-android-0.0.40-00.aab) · [Выпуск 0.0.40-00](https://github.com/degtech-official/w22ndc-android-demo-client/releases/tag/v0.0.40-00)
+
+Для прямой установки магазина выберите снабженца с манипулятором и нажмите «Перезарядить союзника». Укажите стрелка с пустым или сломанным магазином и номер запасного из кузова. Держите машины рядом на земле 8 с.
 
 Клиент показывает рельеф, заряд аккумуляторов, состояние деталей, доступные стороны промышленных куч и области, обнаруженные своими локаторами. Попытка сменить процессор скрыта. Сравните окраску со списком своих машин. Android остаётся клиентом наблюдения. Действия доступны на компьютере и через скрипты. [Механики игры](https://w22ndc.sknt.ru/mechanics/) · [Правила FFA](https://w22ndc.sknt.ru/pvp/ffa/)
 
@@ -22,7 +24,7 @@
 
 | Файл | SHA-256 |
 | --- | --- |
-| APK | `d2aa0d5cb5b813e10ab56728d1f7cb7c0d97c03db18a71c494ced2aefff7df95` |
-| AAB | `552151dd374a5b08e330b231bec02c783da3bc4266109160321f15a3ad80320f` |
+| APK | `3a93a723615dd50111a3189a67397cdc7372895da9c3e6b6919772c119f03a48` |
+| AAB | `a4c870f8f95bb1724fc95d0fb79ca1348f33fbb248a8f4e8ad506eb7d526d569` |
 
-[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.39-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.39-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
+[Код и скрипт сборки](https://github.com/degtech-official/w22ndc-demo-client/tree/v0.0.40-00) · [Визуальный гайд](https://github.com/degtech-official/w22ndc-demo-client/blob/v0.0.40-00/docs/visual-style.md) · [MCP](https://w22ndc.sknt.ru/mcp/)
